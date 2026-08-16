@@ -4,9 +4,9 @@
 
 ## Завдання
 
-- **Задача 1** — [task-1.js](./task-1.js): функція `makeTransaction` формує повідомлення про замовлення дроїдів.
-- **Задача 2** — [task-2.js](./task-2.js): функція `getShippingMessage` формує повідомлення про вартість доставки.
-- **Задача 3** — [task-3.js](./task-3.js): функція `getElementWidth` обчислює загальну ширину елемента з урахуванням `box-sizing: border-box`.
+- **Задача 1** — [js/task-1.js](./js/task-1.js): функція `makeTransaction` формує повідомлення про замовлення дроїдів.
+- **Задача 2** — [js/task-2.js](./js/task-2.js): функція `getShippingMessage` формує повідомлення про вартість доставки.
+- **Задача 3** — [js/task-3.js](./js/task-3.js): функція `getElementWidth` обчислює загальну ширину елемента з урахуванням `box-sizing: border-box`.
 
 ## Запуск
 
